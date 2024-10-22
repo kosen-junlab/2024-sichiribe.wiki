@@ -17,6 +17,6 @@ CLI及びGUIでの操作が可能である。
 ## マニュアル
 
 - [インストール方法](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install)
-- GUIアプリのビルド方法
+- [GUIアプリのビルド方法](https://github.com/EbinaKai/Sichiribe/wiki/how-to-build-gui-app)
 - GUIアプリの使い方
 - CLIからの実行
