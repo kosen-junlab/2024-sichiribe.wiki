@@ -68,13 +68,14 @@ pip install tflite-runtime
 ### フルバージョンの Tensorflow を使用する場合
 
 ```bash
-mkdir model
+mkdir -p model
 curl -L -o model/model_100x100.keras https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.1/model_100x100.keras
 ```
 
 ### tflite-runtime を使用する場合
 
 ```bash
+mkdir -p model
 curl -L -o model/model_100x100.tflite https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.2/model_100x100.tflite
 ```
 
