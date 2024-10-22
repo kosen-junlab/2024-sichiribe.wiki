@@ -14,7 +14,7 @@
 git clone https://github.com/EbinaKai/Sichiribe.git
 cd Sichiribe
 
-# 仮想環境の作成
+# venv で仮想環境を作成
 python3 -m venv env
 
 # 仮想環境の有効化
