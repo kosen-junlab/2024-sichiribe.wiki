@@ -29,7 +29,12 @@ pip install -r requirements.txt
 
 このプロジェクトでは、7セグメントディスプレイの数字の推論処理の部分にニューラルネットワークを用いているため、計算ライブラリとして **Tensorflow** をインストールする必要がある。
 
-このライブラリは、サイズが 1GB ほどあるのだが、軽量版の **tflite-runtime** というライブラリが、Edgeデバイス用として Linux の `x86_64` 用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
+**Tensorflow** はサイズが 1GB ほどある。軽量版の **tflite-runtime** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
+
+> [!TIP]
+> もしも、サイズが大きいフルバージョンの **Tensorflow** を使いたくない場合は、自分でビルドするという方法もある。
+> 詳細は [こちら](https://github.com/EbinaKai/Sichiribe/blob/main/docs/about_tensorflow.md) を参考にしてほしい。
+
 
 ### フルバージョンの Tensorflow をインストールする場合
 
