@@ -79,4 +79,4 @@ mkdir -p model
 curl -L -o model/model_100x100.tflite https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.2/model_100x100.tflite
 ```
 
-以上
+以上。
