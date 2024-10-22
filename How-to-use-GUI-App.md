@@ -4,7 +4,7 @@ GUIアプリの使い方を説明する。
 
 ## 起動方法
 
-Exe化 されたアプリは、アプリアイコンをダブルクリックすればもちろん起動するが、ソースコードから起動するには以下を実行する。[**venv* で作成した仮想環境](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を有効化していること。
+Exe化 されたアプリは、アプリアイコンをダブルクリックすればもちろん起動するが、ソースコードから起動するには以下を実行する。[**venv** で作成した仮想環境](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を有効化していること。
 
 ```bash
 python app.py
