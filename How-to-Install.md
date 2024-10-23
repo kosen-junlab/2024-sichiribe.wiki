@@ -29,12 +29,19 @@ pip install -r requirements.txt
 
 このプロジェクトでは、7セグメントディスプレイの数字の推論処理の部分にニューラルネットワークを用いているため、計算ライブラリとして [**Tensorflow**](https://www.tensorflow.org/?hl=ja) または [**ONNX**](https://onnx.ai) をインストールする必要がある。
 
-**Tensorflow** はサイズが 1GB ほどある。軽量版の **tflite-runtime** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
+多くのプラットフォームに対応している **ONNX**  を推奨する。このライブラリは、再学習などはできないが、サイズが小さい。
+
+**Tensorflow** はサイズが 1GB ほどある。軽量版の **Tensorflow Lite (tflite-runtime)** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
 
 > [!TIP]
-> もしも、サイズが大きいフルバージョンの **Tensorflow** を使いたくない場合は、自分でビルドするという方法もある。
+> もしも対応していないプラットフォームで **Tensorflow Lite** を使いたい場合は、自分でビルドするという方法もある。
 > 詳細は [こちら](https://github.com/EbinaKai/Sichiribe/wiki/How-to-build-tflite%E2%80%90runtime) を参考にしてほしい。
 
+### ONNX をインストールする場合
+
+```bash
+pip install onnxruntime
+```
 
 ### フルバージョンの Tensorflow をインストールする場合
 
@@ -63,7 +70,13 @@ pip install tflite-runtime
 
 > [!TIP]
 > 厳密には Tensorflow は Tensorflow-Lite を含むので動かすことは可能だが、精度が落ちる事があるため `.keras` モデルを使用している。  
-> どちらも `.tflite` 形式のモデルで動作させるように変更するのように、誰かアップデートしてくれてもいいよ。
+
+### **ONNX** を使用する場合
+
+```bash
+mkdir -p model
+curl -L -o model/model_100x100.onnx https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.6/model_100x100.onnx
+```
 
 ### フルバージョンの Tensorflow を使用する場合
 
@@ -77,13 +90,6 @@ curl -L -o model/model_100x100.keras https://github.com/EbinaKai/Sichiribe/relea
 ```bash
 mkdir -p model
 curl -L -o model/model_100x100.tflite https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.2/model_100x100.tflite
-```
-
-### onnxruntime を使用する場合
-
-```bash
-mkdir -p model
-curl -L -o model/model_100x100.onnx https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.6/model_100x100.onnx
 ```
 
 以上。
