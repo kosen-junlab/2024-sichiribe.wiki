@@ -2,8 +2,6 @@
 
 詳しいことは [公式サイト](https://www.tensorflow.org/lite/guide/build_cmake_pip?hl=ja) を参照してほしい。
 
-ビルドには [**Bazel**](https://bazel.build/install?hl=ja) が必要なので事前にインストールすること。
-
 今回のビルド環境を以下に示す。
 
 ```bash
@@ -23,6 +21,8 @@ Hardware:
 ```
 
 **Tensorflow** 公式リポジトリからソースコードを持ってきて、ビルドを実行。
+
+ビルドには [**Bazel**](https://bazel.build/install?hl=ja) が必要なので事前にインストールすること。
 
 ```bash
 cd ~
