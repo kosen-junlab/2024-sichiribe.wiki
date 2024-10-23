@@ -5,7 +5,9 @@
 
 [venv で作成した仮想環境](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を有効化していること。
 
-## カメラ映像のリアルタイム解析 by live.py
+<h2 id="execution-live">
+カメラ映像のリアルタイム解析 by live.py
+</h2>
 
 ```bash
 # 短時間解析 0.1分（6秒）のサンプル
@@ -45,7 +47,9 @@ python live.py --device 1 \
    3. 途中で止めるとデータが飛ぶので注意
 5. 読み取った内容を指定された形式でファイルに出力する
 
-## 動画ファイルの解析 by replay.py
+<h2 id="execution-replay">
+動画ファイルの解析 by replay.py
+</h2>
 
 test/sample.mp4 を解析する場合
 
