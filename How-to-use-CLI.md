@@ -1,6 +1,6 @@
 # CLIからの実行
 
-- カメラを接続して、ライブで解析する場合は、`live.py` を実行する。
+- カメラを接続して、リアルタイムで解析する場合は、`live.py` を実行する。
 - 7セグメント表示器を撮影した動画から表示内容を解析するには `replay.py` を実行する。
 
 [venv で作成した仮想環境](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を有効化していること。
