@@ -20,7 +20,7 @@ Hardware:
       Activation Lock Status: Enabled
 ```
 
-**Tensorflow** 公式リポジトリからソースコードを持ってきて、ビルドを実行。
+**Tensorflow** 公式リポジトリからソースコードを持ってきて、ビルドを実行する。
 
 ビルドには [**Bazel**](https://bazel.build/install?hl=ja) が必要なので事前にインストールすること。
 
