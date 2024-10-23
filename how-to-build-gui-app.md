@@ -34,7 +34,7 @@ pip install PySide6_Essentials
 
 しかし、問題はライブラリ自体が 1GB を超えることだった。軽量で推論機能のみが含まれる **tflite-runtime** は、エッジデバイス向けに linux 向け（x86_64のみ）のビルドしか配布されていない。その他のプラットフォーム用には自分でビルドする必要があった。  
 
-**tflite-runtime** のビルドについて、詳しくは [こちら](https://github.com/EbinaKai/Sichiribe/blob/main/docs/about_tensorflow.md) を参照してほしい。
+**tflite-runtime** のビルドについて、詳しくは [こちら](https://github.com/EbinaKai/Sichiribe/wiki/How-to-build-tflite%E2%80%90runtime) を参照してほしい。
 
 ## アプリのビルド
 
