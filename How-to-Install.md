@@ -25,9 +25,9 @@ python3 -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## Tensorflow について
+## 計算ライブラリ について
 
-このプロジェクトでは、7セグメントディスプレイの数字の推論処理の部分にニューラルネットワークを用いているため、計算ライブラリとして [**Tensorflow**](https://www.tensorflow.org/?hl=ja) をインストールする必要がある。
+このプロジェクトでは、7セグメントディスプレイの数字の推論処理の部分にニューラルネットワークを用いているため、計算ライブラリとして [**Tensorflow**](https://www.tensorflow.org/?hl=ja) または [**ONNX**](https://onnx.ai) をインストールする必要がある。
 
 **Tensorflow** はサイズが 1GB ほどある。軽量版の **tflite-runtime** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
 
@@ -77,6 +77,13 @@ curl -L -o model/model_100x100.keras https://github.com/EbinaKai/Sichiribe/relea
 ```bash
 mkdir -p model
 curl -L -o model/model_100x100.tflite https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.2/model_100x100.tflite
+```
+
+### onnxruntime を使用する場合
+
+```bash
+mkdir -p model
+curl -L -o model/model_100x100.onnx https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.6/model_100x100.onnx
 ```
 
 以上。
