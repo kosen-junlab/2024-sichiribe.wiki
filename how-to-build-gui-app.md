@@ -49,6 +49,8 @@ pip install nuitka zstandard imageio
 
 ```zsh
 cp -f app.py Sichiribe.py
+export LDFLAGS="-L/opt/homebrew/opt/gettext/lib -lintl"
+export CPPFLAGS="-I/opt/homebrew/opt/gettext/include"
 python -m nuitka \
     --remove-output \
     --enable-plugins=pyside6 \
