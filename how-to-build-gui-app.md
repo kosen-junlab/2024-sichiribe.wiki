@@ -30,7 +30,8 @@ pip install PySide6_Essentials
 
 アプリサイズの圧縮において一番の問題は **Tensorflow** だった。ライブラリのフルサイズが1GBを超える。アプリ内では推論機能のみを用い、学習は行わないため、どうにか不要な機能を取り除きたい。  
 
-まず、使用する学習済モデルを `.keras` から `.tflite` 形式に変換し、`tensorflow lite` を用いることで、モデルサイズを1/3ほどに圧縮できた。  
+まず、使用する学習済モデルを `.keras` から `.tflite` 形式に変換し、`tensorflow lite` を用いることで、モデルサイズを1/3ほどに圧縮できた。
+
 しかし、問題はライブラリ自体が 1GB を超えることだった。軽量で推論機能のみが含まれる **tflite-runtime** は、エッジデバイス向けに linux 向け（x86_64のみ）のビルドしか配布されていない。その他のプラットフォーム用には自分でビルドする必要があった。  
 
 **tflite-runtime** のビルドについて、詳しくは [こちら](https://github.com/EbinaKai/Sichiribe/blob/main/docs/about_tensorflow.md) を参照してほしい。
