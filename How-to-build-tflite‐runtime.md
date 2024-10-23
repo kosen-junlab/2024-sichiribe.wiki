@@ -48,9 +48,9 @@ ls ~/tensorflow-src/tensorflow/lite/tools/pip_package/gen/tflite_pip/python3/dis
 [venv で作成した仮想環境](https://github.com/EbinaKai/Sichiribe/wiki/How-to-Install#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) を有効化していること。
 
 ```python
-mkdir externals
-cp ~/tensorflow-src/tensorflow/lite/tools/pip_package/gen/tflite_pip/python3/dist/*.whl externals
-pip install externals/*
+mkdir lib
+cp ~/tensorflow-src/tensorflow/lite/tools/pip_package/gen/tflite_pip/python3/dist/*.whl lib
+pip install lib/*
 ```
 
 以上。
