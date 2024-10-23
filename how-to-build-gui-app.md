@@ -52,8 +52,8 @@ pip install nuitka zstandard orderedset imageio
 ビルド用のスクリプトは `script/build.sh` である。brewでインストールしたライブラリ用の変数も含むが、各自必要なら編集して実行してほしい。また、dmg形式にパッケージしてくれる。
 
 ```bash
-# ビルド＆パッケージング
-source script/build.sh
+# ビルド＆パッケージング（MacOS用）
+source script/build_macos.sh
 ```
 
 > [!CAUTION]
