@@ -33,7 +33,7 @@ pip install -r requirements.txt
 
 > [!TIP]
 > もしも、サイズが大きいフルバージョンの **Tensorflow** を使いたくない場合は、自分でビルドするという方法もある。
-> 詳細は [こちら](https://github.com/EbinaKai/Sichiribe/blob/main/docs/about_tensorflow.md) を参考にしてほしい。
+> 詳細は [こちら](https://github.com/EbinaKai/Sichiribe/wiki/How-to-build-tflite%E2%80%90runtime) を参考にしてほしい。
 
 
 ### フルバージョンの Tensorflow をインストールする場合
