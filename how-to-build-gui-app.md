@@ -65,6 +65,10 @@ python -m nuitka \
 rm Sichiribe.py
 ```
 
+> [!NOTE]
+> ビルド時に `gettext` ライブラリへのリンクが見つからないとか言われたから homebrew でインストールしたパスを環境変数として追加した。  
+> 私の環境固有のものかもしれないが、一応載せておく。
+
 ### Windows
 
 ```powershell
