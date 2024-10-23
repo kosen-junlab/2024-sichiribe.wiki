@@ -53,7 +53,7 @@ pip install nuitka zstandard orderedset imageio
 
 ```bash
 # ビルド＆パッケージング（MacOS用）
-source script/build_macos.sh
+bash script/build_macos.sh
 ```
 
 > [!CAUTION]
