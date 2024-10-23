@@ -62,7 +62,7 @@ pip install tflite-runtime
 **Tensorflow** と軽量版の **tflite-runtime** では使われるモデルが異なる（**Tensorflow** は `.keras` で、 **tflite-runtime** は `.tflite`）。そのため、先程インストールしたライブラリに合わせてダウンロードするモデルを選択する必要がある。
 
 > [!TIP]
-> 厳密には Tensorflow は Tensorflow-Lite を含むので動かすことは可能だが、精度が落ちる事があるため `.keras` モデルを使用している。 
+> 厳密には Tensorflow は Tensorflow-Lite を含むので動かすことは可能だが、精度が落ちる事があるため `.keras` モデルを使用している。  
 > どちらも `.tflite` 形式のモデルで動作させるように変更するのように、誰かアップデートしてくれてもいいよ。
 
 ### フルバージョンの Tensorflow を使用する場合
