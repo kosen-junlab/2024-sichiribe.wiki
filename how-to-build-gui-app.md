@@ -43,7 +43,7 @@ pip install PySide6_Essentials
 Nuitkaを使ってビルドするには以下のライブラリが必要なのでインストールする。  
 
 ```bash
-pip install nuitka zstandard orderedset imageio
+pip install nuitka zstandard imageio
 ```
 
 > [!NOTE]
