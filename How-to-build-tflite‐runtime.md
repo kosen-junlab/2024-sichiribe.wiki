@@ -32,6 +32,7 @@ cd tensorflow-src
 # ビルド環境を作成
 python -m venv env 
 source ./env/bin/activate
+pip install --upgrade pip
 pip install numpy wheel pybind11
 
 # MacOS用にビルドを実行
