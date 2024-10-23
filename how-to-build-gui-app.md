@@ -1,6 +1,6 @@
 # GUI アプリのビルド方法
 
-私は、このプロジェクトの引き継ぎを考えて、プログラムをGUI化及びExe化、つまりアプリ化することを目指した。  
+私は、このプロジェクトの引き継ぎを考えて、プログラムを GUI化 及び Exe化（アプリ化）することを目指した。  
 
 GUIを構築するためのフレームワークには比較的ネイティブアプリに近いデザインに出力される **PySide** を用いた。
 
@@ -43,17 +43,60 @@ Nuitkaを使ってビルドするには以下のライブラリが必要なの�
 pip install nuitka zstandard imageio
 ```
 
-> [!NOTE]
-> 私の環境である MacOS では、Nuitka 側の対応が完全ではないためか、アプリ名の指定が効かなかったので、`app.py` を `Sichiribe.py` にリネームした。
+プラットフォームによって必要な引数が若干違うので、各自の環境に合わせて実行すること。
 
-ビルド用のスクリプトは `script/build.sh` である。brewでインストールしたライブラリ用の変数も含むが、各自必要なら編集して実行してほしい。また、dmg形式にパッケージしてくれる。
+### MacOS
 
-```bash
-# ビルド＆パッケージング（MacOS用）
-bash script/build_macos.sh
+```zsh
+cp -f app.py Sichiribe.py
+python -m nuitka \
+    --remove-output \
+    --enable-plugins=pyside6 \
+    --include-module=matplotlib.backends.backend_qt5agg \
+    --include-data-dir=./model=model \
+    --include-data-dir=./gui/images=gui/images \
+    --macos-create-app-bundle \
+    --macos-app-name=Sichiribe \
+    --macos-app-icon=script/Sichiribe_icon.png \
+    --macos-app-protected-resource="NSCameraUsageDescription:Camera access" \
+    Sichiribe.py
+rm Sichiribe.py
 ```
 
-> [!CAUTION]
-> ビルド用のスクリプトは MacOS ARM アーキテクチャ用なので、Windows環境や Intel Mac の場合はスクリプトを書き換える必要がある点に留意すること。
+### Windows
+
+```powershell
+cp -f app.py Sichiribe.py
+python -m nuitka \
+    --onefile \
+    --standalone \
+    --show-progress \
+    --product-name=Sichiribe \
+    --enable-plugins=pyside6 \
+    --include-module=matplotlib.backends.backend_qt5agg \
+    --include-data-dir=./model=model \
+    --include-data-dir=./gui/images=gui/images/splash_image.png \
+    --windows-icon-from-ico=script/Sichiribe_icon.png \
+    app.py
+rm Sichiribe.py
+```
+
+### Linux
+
+```bash
+cp -f app.py Sichiribe.py
+python -m nuitka \
+    --onefile \
+    --standalone \
+    --show-progress \
+    --product-name=Sichiribe \
+    --enable-plugins=pyside6 \
+    --include-module=matplotlib.backends.backend_qt5agg \
+    --include-data-dir=./model=model \
+    --include-data-dir=./gui/images=gui/images/splash_image.png \
+    --linux-icon=script/Sichiribe_icon.png \
+    app.py
+rm Sichiribe.py
+```
 
 以上。
