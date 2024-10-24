@@ -1,7 +1,7 @@
 <div align="center" style="margin-top: 20px;">
    <img
       src="https://github.com/user-attachments/assets/0c44a394-15ad-4e9e-b8bb-fba086ad613d"
-      alt="Reminders MenuBar"
+      alt="Sichiribe icon"
       width="100"
    >
    <h1>Sichiribe</h1>
