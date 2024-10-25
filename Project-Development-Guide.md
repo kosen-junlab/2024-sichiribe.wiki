@@ -14,7 +14,7 @@
 
 ## コードフォーマット (Code Formatting)
 
-```bash
+```make
 make format
 ```
 
