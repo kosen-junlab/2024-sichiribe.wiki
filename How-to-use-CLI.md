@@ -57,7 +57,7 @@ test/sample.mp4 を解析する場合
 python3 replay.py sample/sample.mp4 --num-digits 4 \
                                     --sampling-sec 5 \
                                     --num-frames 30 \
-                                    --skip-sec 0 \
+                                    --skip 0 \
                                     --format csv \
                                     --save-frame \
                                     --debug
