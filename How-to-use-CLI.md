@@ -71,7 +71,7 @@ python3 replay.py sample/sample.mp4 --num-digits 4 \
 | --num-digits 4 | 7セグメント表示器の桁数 |
 | --sampling-sec 5 | 動画をサンプリングする頻度 |  
 | --num-frames 30 | 一回のサンプリングで何フレーム取得するか |  
-| --skip-sec 0 | 動画の解析を始めるタイミング |  
+| --skip 0 | 動画の解析を始めるタイミング |  
 | --format csv | 出力形式 (json または csv) |
 | --save-frame | キャプチャしたフレームを保存するか（保存しない場合、メモリの使用量が増加します） |
 | --debug | ログをデバッグモードにする場合は含める |
