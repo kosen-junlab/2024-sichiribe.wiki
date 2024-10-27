@@ -54,7 +54,7 @@ python live.py --device 1 \
 test/sample.mp4 を解析する場合
 
 ```bash
-python3 replay.py test/sample.mp4 --num-digits 4 \
+python3 replay.py sample/sample.mp4 --num-digits 4 \
                                   --sampling-sec 5 \
                                   --num-frames 30 \
                                   --skip-sec 0 \
