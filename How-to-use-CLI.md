@@ -55,12 +55,12 @@ test/sample.mp4 を解析する場合
 
 ```bash
 python3 replay.py sample/sample.mp4 --num-digits 4 \
-                                  --sampling-sec 5 \
-                                  --num-frames 30 \
-                                  --skip-sec 0 \
-                                  --format csv \
-                                  --save-frame \
-                                  --debug
+                                    --sampling-sec 5 \
+                                    --num-frames 30 \
+                                    --skip-sec 0 \
+                                    --format csv \
+                                    --save-frame \
+                                    --debug
 ```
 
 動画のパス以外はオプションなので、含めずに実行することも可能である。
