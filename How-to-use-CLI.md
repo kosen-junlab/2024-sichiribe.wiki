@@ -11,7 +11,7 @@
 
 ```bash
 # 短時間解析 0.1分（6秒）のサンプル
-python live.py --device 1 \
+python live.py --device 0 \
                --num-frames 10 \
                --sampling-sec 2 \
                --total-sampling-min 0.1 \
