@@ -59,7 +59,7 @@ python -m nuitka \
     --include-data-dir=./gui/images=gui/images \
     --macos-create-app-bundle \
     --macos-app-name=Sichiribe \
-    --macos-app-icon=script/Sichiribe_icon.png \
+    --macos-app-icon=res/Sichiribe_icon.png \
     --macos-app-protected-resource="NSCameraUsageDescription:Camera access" \
     Sichiribe.py
 rm Sichiribe.py
@@ -82,7 +82,7 @@ python -m nuitka \
     --include-module=matplotlib.backends.backend_qt5agg \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
-    --windows-icon-from-ico=script/Sichiribe_icon.png \
+    --windows-icon-from-ico=res/Sichiribe_icon.png \
     app.py
 rm Sichiribe.py
 ```
@@ -100,7 +100,7 @@ python -m nuitka \
     --include-module=matplotlib.backends.backend_qt5agg \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
-    --linux-icon=script/Sichiribe_icon.png \
+    --linux-icon=res/Sichiribe_icon.png \
     app.py
 rm Sichiribe.py
 ```
