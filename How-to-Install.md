@@ -39,7 +39,7 @@ pip install -r requirements.txt
 
 ### ONNX をインストールする場合
 
-デフォルトでインストールされているので、追加でインストールする必要はない。アンインストールした場合は以下のコマンドで再インストールできる。
+デフォルトでインストールされている（ [requirementes.txt](https://github.com/EbinaKai/Sichiribe/blob/main/requirements.txt) に記載されている）ので、追加でインストールする必要はない。アンインストールした場合は以下のコマンドで再インストールできる。
 
 ```bash
 pip install onnxruntime
