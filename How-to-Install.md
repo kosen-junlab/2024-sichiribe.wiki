@@ -58,7 +58,7 @@ pip install tensorflow==2.17.0
 > pip install tensorflow-metal
 > ```
 
-### tflite-runtime をインストールする場合
+### Tensorflow Lite をインストールする場合
 
 ```bash
 pip install tflite-runtime
@@ -68,7 +68,7 @@ pip install tflite-runtime
 
 先ほどダウンロードしたソースコードには学習済モデルは含まれていないので、追加でダウンロードして適切なディレクトリ（`./model`）に設置する必要がある。
 
-**ONNX** と **Tensorflow** 、軽量版の **tflite-runtime** では使われるモデルが異なる（**ONNX** は `.onnx` で、**Tensorflow** は `.keras` 、 **tflite-runtime** は `.tflite`）。そのため、先程インストールしたライブラリに合わせてダウンロードするモデルを選択する必要がある。
+**ONNX** と **Tensorflow** 、軽量版の **Tensorflow Lite** では使われるモデルが異なる（**ONNX** は `.onnx` で、**Tensorflow** は `.keras` 、 **Tensorflow Lite** は `.tflite`）。そのため、先程インストールしたライブラリに合わせてダウンロードするモデルを選択する必要がある。
 
 > [!TIP]
 > 厳密には Tensorflow は Tensorflow-Lite を含むので動かすことは可能だが、精度が落ちる事があるため `.keras` モデルを使用している。  
@@ -87,7 +87,7 @@ mkdir -p model
 curl -L -o model/model_100x100.keras https://github.com/EbinaKai/Sichiribe/releases/download/v0.1.1/model_100x100.keras
 ```
 
-### tflite-runtime を使用する場合
+### Tensorflow Lite を使用する場合
 
 ```bash
 mkdir -p model
