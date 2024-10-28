@@ -51,7 +51,7 @@ python live.py --device 0 \
 動画ファイルの解析 by replay.py
 </h2>
 
-test/sample.mp4 を解析する場合
+sample/sample.mp4 を解析する場合
 
 ```bash
 python3 replay.py sample/sample.mp4 --num-digits 4 \
@@ -67,7 +67,7 @@ python3 replay.py sample/sample.mp4 --num-digits 4 \
 
 | 引数 | 説明 | デフォルト値 |
 | --- | --- | --- |
-| test/sample.mp4 | 解析する動画のパス | 必須 |
+| sample/sample.mp4 | 解析する動画のパス | 必須 |
 | --num-digits | 7セグメント表示器の桁数 | 4 |
 | --sampling-sec | 動画をサンプリングする頻度（秒） | 10 |
 | --num-frames | 一回のサンプリングで何フレーム取得するか | 20 |
