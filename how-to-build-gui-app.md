@@ -55,6 +55,7 @@ python -m nuitka \
     --remove-output \
     --enable-plugins=pyside6 \
     --include-module=matplotlib.backends.backend_qt5agg \
+    --nofollow-import-to=tensorflow \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images \
     --macos-create-app-bundle \
@@ -80,6 +81,7 @@ python -m nuitka \
     --product-name=Sichiribe \
     --enable-plugins=pyside6 \
     --include-module=matplotlib.backends.backend_qt5agg \
+    --nofollow-import-to=tensorflow \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
     --windows-icon-from-ico=res/Sichiribe_icon.png \
@@ -98,6 +100,7 @@ python -m nuitka \
     --product-name=Sichiribe \
     --enable-plugins=pyside6 \
     --include-module=matplotlib.backends.backend_qt5agg \
+    --nofollow-import-to=tensorflow \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
     --linux-icon=res/Sichiribe_icon.png \
