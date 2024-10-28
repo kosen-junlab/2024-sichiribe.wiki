@@ -31,7 +31,7 @@ pip install -r requirements.txt
 
 多くのプラットフォームに対応している **ONNX**  を推奨する。このライブラリは、再学習などはできないが、サイズが小さい。
 
-**Tensorflow** はサイズが 1GB ほどある。軽量版の **Tensorflow Lite (tflite-runtime)** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし、`x86_64` のアーキテクチャを使用している場合は **tflite-runtime** をインストールしても動作する。
+**Tensorflow** はサイズが 1GB ほどある。軽量版の **Tensorflow Lite (tflite-runtime)** というライブラリが、Edgeデバイス用として Linux の `x86_64` アーキテクチャ用にだけ、公式からのビルドが提供されている。もし使用している場合は **tflite-runtime** をインストールしても動作する。
 
 > [!TIP]
 > もしも対応していないプラットフォームで **Tensorflow Lite** を使いたい場合は、自分でビルドするという方法もある。
