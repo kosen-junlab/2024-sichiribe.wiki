@@ -8,6 +8,7 @@ Exe化 されたアプリは、アプリアイコンをダブルクリックす�
 
 ```bash
 python app.py
+python app.py --debug  # 詳細なログを出力する場合
 ```
 
 > [!IMPORTANT]
