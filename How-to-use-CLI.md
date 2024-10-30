@@ -48,8 +48,8 @@ python live.py --device 0 \
    2. 設定された解析時間を超えた場合にサンプリングを終了
    3. 途中で止めるとデータが飛ぶので注意
 5. 読み取った内容を指定された形式でファイルに出力する
-   1. 出力先は results/timestamp ディレクトリ
-   2. フレームを保存した場合は、 results/timestamp/frames ディレクトリに保存される。
+   1. 出力先は `results/timestamp` ディレクトリ
+   2. 取得したフレームは `results/timestamp/frames` ディレクトリに保存される。
 
 <h2 id="execution-replay">
 動画ファイルの解析 by replay.py
@@ -91,7 +91,7 @@ python3 replay.py sample/sample.mp4 --num-digits 4 \
    3. 確認ウィンドウがアクティブな状態で y を押下して確定
 4. クロップした部分を解析して表示内容を読み取る
 5. 読み取った内容を指定された形式でファイルに出力する
-   1. 出力先は results/timestamp ディレクトリ
-   2. フレームを保存した場合は、 results/timestamp/frames ディレクトリに保存される。
+   1. 出力先は `results/timestamp` ディレクトリ
+   2. 取得したフレームは `results/timestamp/frames` ディレクトリに保存される。
 
 以上。
