@@ -10,13 +10,14 @@
 | `cores/frame_editor.py` | 動画のフレームに関する機能及び7セグメント表示器の領域選択機能 |
 | `cores/detector.py` | 7セグ表示器から数字を推測するプログラムの親クラス |
 | `cores/cnn.py` | CNNモデルを用いて画像から数字を取得するプログラムのコア部分 |
-| `cores/cnn.py` | CNNモデルをTensorflowのフルバージョン(.kerasモデル)で動かす場合 |
-| `cores/cnn_lite.py` | CNNモデルをtflite-runtime(.tfliteモデル)で動かす場合 |
+| `cores/cnn_tf.py` | CNNモデルをTensorflowのフルバージョン(.kerasモデル)で動かす場合 |
+| `cores/cnn_tflite.py` | CNNモデルをtflite-runtime(.tfliteモデル)で動かす場合 |
+| `cores/cnn_onnx.py` | CNNモデルをONNXで動かす場合 |
 | `cores/export_utils.py` | 取得した結果を任意の形式で出力・保存する機能 |
 | `train/train.py` | CNNモデルを学習させるプログラム |
 | `train/conv_keras2tf.py` | Kerasモデルをtflite形式に変換するプログラム |
 | `gui/utils/common.py` | GUI用の汎用的な機能の関数詰め合わせ |
-| `**gui**/utils/router.py` | GUIの各ページのルーティング関数 |
+| `gui/utils/router.py` | GUIの各ページのルーティング関数 |
 | `gui/utils/screen_manager.py` | GUIの各ページの管理クラス |
 | `gui/views/splash_view.py` | GUI起動後のスプラッシュ画像 |
 | `gui/views/main_view.py` | メインページ。この中に各ページをラップする |
@@ -34,4 +35,5 @@
 | `gui/workers/frame_devide_worker.py` | 動画ファイル解析のフレーム分割のバックグランド処理 |
 | `gui/workers/replay_detect_worker.py` | 動画ファイル解析の推論のバックグランド処理 |
 | `gui/widgets/mpl_canvas_widget.py` | グラフを表示するウィジェット |
-| `sample/*` | テスト用ファイル |
+| `tests/*` | ユニットテスト |
+| `sample/*` | サンプルファイル |
