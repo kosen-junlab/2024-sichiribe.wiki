@@ -11,8 +11,8 @@
 
 ```bash
 # ソースコードのダウンロード
-git clone https://github.com/EbinaKai/Sichiribe.git
-cd Sichiribe
+git clone https://github.com/EbinaKai/sichiribe.git
+cd sichiribe
 
 # venv で仮想環境を作成
 python3 -m venv env
