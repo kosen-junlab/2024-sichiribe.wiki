@@ -85,7 +85,7 @@ python -m nuitka \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
     --windows-icon-from-ico=res/Sichiribe_icon.png \
-    app.py
+    Sichiribe.py
 rm Sichiribe.py
 ```
 
@@ -104,7 +104,7 @@ python -m nuitka \
     --include-data-dir=./model=model \
     --include-data-dir=./gui/images=gui/images/splash_image.png \
     --linux-icon=res/Sichiribe_icon.png \
-    app.py
+    Sichiribe.py
 rm Sichiribe.py
 ```
 
