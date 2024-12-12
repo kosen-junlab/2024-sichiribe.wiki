@@ -1,5 +1,7 @@
 # ファイル構造
 
+[APIドキュメントはこちら](https://ebinakai.github.io/sichiribe/)
+
 | ファイル | 説明 |
 | --- | --- |  
 | `app.py` | GUIアプリケーションの起動 |
